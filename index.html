@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Harrison Siegel – CV</title>
+<meta name="description" content="CV of Harrison Siegel, postdoctoral researcher at Perimeter Institute, working on black-hole ringdowns, gravitational-wave data analysis and fast radio bursts.">
+<style>
+:root {
+  color-scheme: light dark;
+  --paper: #ffffff;
+  --ink: #000000;
+  --soft: #55505c;
+  --link: #2b5f86;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --paper: #1c1722;
+    --ink: #f1eef4;
+    --soft: #b3abbd;
+    --link: #7cc7c3;
+  }
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font: 1.0625rem/1.55 Charter, "Bitstream Charter", "Sitka Text", Cambria, "Noto Serif", serif;
+}
+.page { max-width: 62rem; margin: 0 auto; padding: 3.5rem 1.5rem 5rem; }
+a { color: var(--link); text-underline-offset: 0.15em; text-decoration-thickness: 1px; }
+a:hover { text-decoration-thickness: 2px; }
+a:focus-visible { outline: 2px solid var(--link); outline-offset: 3px; }
+h1, h2, h3, p, ul, ol { margin: 0; padding: 0; }
+ul { list-style: none; }
+
+h1 { font-size: clamp(2.25rem, 6vw, 3.25rem); line-height: 1.1; letter-spacing: -0.015em; }
+.role { margin-top: 0.5rem; font-size: 1.25rem; }
+.links { display: flex; flex-wrap: wrap; gap: 0.25rem 1.5rem; margin-top: 0.75rem; }
+header { margin-bottom: 3.5rem; }
+
+.section { display: grid; grid-template-columns: 11rem minmax(0, 1fr); column-gap: 2.5rem; margin-bottom: 3rem; }
+h2 { font-size: 1.25rem; line-height: 1.3; }
+h3 { font-size: 1.0625rem; line-height: 1.45; }
+h3 .aside { font-weight: 400; }
+.entry + .entry { margin-top: 1.5rem; }
+.head { display: flex; flex-wrap: wrap; justify-content: space-between; column-gap: 1.5rem; }
+.when, .where { color: var(--soft); }
+.when { font-variant-numeric: tabular-nums; white-space: nowrap; }
+.entry p { max-width: 68ch; }
+
+.dated li { display: grid; grid-template-columns: minmax(0, 1fr) auto; column-gap: 1.5rem; padding: 0.15rem 0; }
+.papers { padding-left: 1.75rem; }
+.papers li { padding-left: 0.35rem; max-width: 72ch; }
+.papers li + li { margin-top: 1rem; }
+.papers li::marker { color: var(--soft); font-variant-numeric: tabular-nums; }
+.papers .title { display: block; font-weight: 700; line-height: 1.4; }
+.papers .ref { display: block; color: var(--soft); }
+.papers .me { font-weight: 700; }
+
+table { border-collapse: collapse; margin-top: 0.25rem; }
+th, td { padding: 0.15rem 0; text-align: left; font-weight: 400; }
+th[scope="col"] { color: var(--soft); }
+td, th:last-child { padding-left: 2.5rem; text-align: right; font-variant-numeric: tabular-nums; }
+
+@media (max-width: 46rem) {
+  .page { padding: 2rem 1.25rem 3.5rem; }
+  .section { display: block; margin-bottom: 2.5rem; }
+  h2 { margin-bottom: 0.75rem; font-size: 1.4rem; }
+}
+@media print {
+  .page { max-width: none; padding: 0; }
+  .links { display: none; }
+  .entry, .papers li { break-inside: avoid; }
+}
+</style>
+</head>
+<body>
+<div class="page">
+
+<header>
+  <h1>Harrison Siegel</h1>
+  <p class="role">Postdoctoral Researcher, Perimeter Institute</p>
+  <p class="links">
+    <a href="cv.pdf">CV as PDF</a>
+    <a href="https://inspirehep.net/authors/1777902">All publications on INSPIRE</a>
+  </p>
+</header>
+
+<main>
+
+<section class="section">
+  <h2>Employment</h2>
+  <div>
+    <div class="entry">
+      <div class="head"><h3>Perimeter Institute for Theoretical Physics</h3><span class="when">Sep. 2025 – Aug. 2028 (expected)</span></div>
+      <p>Postdoctoral Research Fellow</p>
+      <p class="where">Waterloo, ON, Canada</p>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <h2>Education</h2>
+  <div>
+    <div class="entry">
+      <div class="head"><h3>Columbia University / Flatiron Institute CCA</h3><span class="when">Sep. 2019 – May 2025</span></div>
+      <p>PhD / Guest Researcher, Physics. Advisors: Yuri Levin, Will Farr</p>
+      <p class="where">New York, NY, USA</p>
+    </div>
+    <div class="entry">
+      <div class="head"><h3>University of California, Santa Barbara</h3><span class="when">Sep. 2015 – May 2019</span></div>
+      <p>BS, Physics (Highest Honors)</p>
+      <p class="where">Santa Barbara, CA, USA</p>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <h2>Collaborations</h2>
+  <div>
+    <div class="entry">
+      <div class="head"><h3>LIGO (Laser Interferometer Gravitational-Wave Observatory)</h3><span class="when">2021 – present</span></div>
+      <p><em>Bayesian data analysis, theory of instrumental noise, collaboration with numerical relativists.</em> Leading perturbed black hole ringdown data analysis and theoretical modeling, and instrumental noise modeling.</p>
+    </div>
+    <div class="entry">
+      <div class="head"><h3>CHIME/FRB (Canadian Hydrogen Intensity Mapping Experiment)</h3><span class="when">2026 – present</span></div>
+      <p><em>Bayesian data analysis.</em> Leading a total re-design of the data analysis pipeline used for CHIME catalogs of Fast Radio Bursts; work involves accelerated Bayesian Markov chain Monte Carlo (MCMC) code developed with JAX.</p>
+    </div>
+    <div class="entry">
+      <div class="head"><h3><a href="https://simonscbhsg.com/">Simons Collaboration on Black Holes and Strong Gravity</a></h3><span class="when">2025 – present</span></div>
+      <p><em>Seminar organizer.</em> Organizing the main collaboration-wide seminar series, selecting invited speakers and hosting talks.</p>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <h2>Key publications</h2>
+  <div>
+    <ol class="papers">
+      <li><span class="title">FRBayes: GPU-accelerated Bayesian inference of fast radio burst morphology</span>
+        <span class="me">Harrison Siegel</span>, et al.
+        <span class="ref">2026, manuscript in prep.</span></li>
+      <li><span class="title">Systematics of misspecified damped sinusoid models fit to black-hole ringdown signals</span>
+        Nicole Khusid, <span class="me">Harrison Siegel</span>
+        <span class="ref">2026, manuscript in prep.</span></li>
+      <li><span class="title">GW231123 ringdown: interpretation as multimodal Kerr signal</span>
+        <span class="me">Harrison Siegel</span>, Nicole Khusid, Max Isi, Will M. Farr
+        <span class="ref">2025, <a href="https://journals.aps.org/prd/abstract/10.1103/v9xh-8nm3">Phys. Rev. D 114, 024050</a>, <a href="https://arxiv.org/abs/2511.02691">arXiv:2511.02691</a></span></li>
+      <li><span class="title">GW231123: A Binary Black Hole Merger with Total Mass 190–265 <i>M</i><sub>☉</sub></span>
+        LVK Collaboration (writing team includes <span class="me">Harrison Siegel</span>)
+        <span class="ref">2025, <a href="https://doi.org/10.3847/2041-8213/ae0c9c">ApJL 993 L25</a>, <a href="https://arxiv.org/abs/2507.08219">arXiv:2507.08219</a></span></li>
+      <li><span class="title">Probing the ringdown perturbation in binary black hole coalescences with an improved quasinormal mode extraction algorithm</span>
+        Keefe Mitman, Isabella Pretto, <span class="me">Harrison Siegel</span>, et al.
+        <span class="ref">2025, <a href="https://journals.aps.org/prd/abstract/10.1103/qq1g-jlnw">Phys. Rev. D 112, 064016</a>, <a href="https://arxiv.org/abs/2503.09678">arXiv:2503.09678</a></span></li>
+      <li><span class="title">Analyzing black-hole ringdowns II: data conditioning</span>
+        <span class="me">Harrison Siegel</span>, Max Isi, Will M. Farr
+        <span class="ref">2024, <a href="https://journals.aps.org/prd/abstract/10.1103/PhysRevD.111.044070">Phys. Rev. D 111, 044070</a>, <a href="https://arxiv.org/abs/2410.02704">arXiv:2410.02704</a></span></li>
+      <li><span class="title">Black hole spectroscopy for precessing binary black hole coalescences</span>
+        Hengrui Zhu, <span class="me">Harrison Siegel</span>, Keefe Mitman, et al.
+        <span class="ref">2023, <a href="https://doi.org/10.1103/PhysRevD.111.064052">Phys. Rev. D 111, 064052</a>, <a href="https://arxiv.org/abs/2312.08588">arXiv:2312.08588</a></span></li>
+      <li><span class="title">Ringdown of GW190521: Hints of multiple quasinormal modes with a precessional interpretation</span>
+        <span class="me">Harrison Siegel</span>, Max Isi, Will M. Farr
+        <span class="ref">2023, <a href="https://journals.aps.org/prd/abstract/10.1103/PhysRevD.108.064008">Phys. Rev. D 108, 064008</a>, <a href="https://arxiv.org/abs/2307.11975">arXiv:2307.11975</a></span></li>
+      <li><span class="title">Revisiting thermal charge carrier refractive noise in semiconductor optics for gravitational-wave interferometers</span>
+        <span class="me">Harrison Siegel</span>, Yuri Levin
+        <span class="ref">2022, <a href="https://journals.aps.org/prd/abstract/10.1103/PhysRevD.107.022002">Phys. Rev. D 107, 022002</a>, <a href="https://arxiv.org/abs/2209.09994">arXiv:2209.09994</a></span></li>
+      <li><span class="title">A High Efficiency Photon Veto for the Light Dark Matter eXperiment</span>
+        LDMX Collaboration (<span class="me">Harrison Siegel</span> previously active collaboration member)
+        <span class="ref">2020, <a href="https://link.springer.com/article/10.1007/JHEP04(2020)003">JHEP 04 (2020) 003</a>, <a href="https://arxiv.org/abs/1912.05535">arXiv:1912.05535</a></span></li>
+    </ol>
+  </div>
+</section>
+
+<section class="section">
+  <h2>Invited talks</h2>
+  <div>
+    <div class="entry">
+      <h3>Seminars and talks</h3>
+      <ul class="dated">
+        <li><span>Harvard CfA: <em>HEAD Seminar</em></span><span class="when">2027</span></li>
+        <li><span>University of Toronto: <em>CITA-LIGO Seminar</em></span><span class="when">2027</span></li>
+        <li><span>MIT Kavli Institute: <em>“Monday Afternoon” Science Talk</em></span><span class="when">2026</span></li>
+        <li><span>Harvard CfA: <em>“Transient Tea” Talk</em></span><span class="when">2026</span></li>
+        <li><span>University of British Columbia: <em>Gravitational Waves Seminar</em></span><span class="when">2026</span></li>
+        <li><span>CIFAR Gravity and the Extreme Universe: <em>Talk at Annual Meeting</em></span><span class="when">2026</span></li>
+        <li><span>McGill University Trottier Space Institute: <em>Seminar</em></span><span class="when">2025</span></li>
+        <li><span>Perimeter Institute: <em>Strong Gravity Seminar</em> (<a href="https://pirsa.org/25010067">recording</a>)</span><span class="when">2025</span></li>
+        <li><span>Caltech: <em>LIGO Seminar</em></span><span class="when">2024</span></li>
+      </ul>
+    </div>
+    <div class="entry">
+      <h3>Conferences</h3>
+      <ul class="dated">
+        <li><span>CIFAR / Helmholtz Information and Data Science Academy: <em>School on Data Science and the Brain</em></span><span class="when">2026</span></li>
+        <li><span>Simons Foundation Collab. on Black Holes and Strong Gravity: <em>Annual Workshop (UC Santa Barbara KITP)</em></span><span class="when">2026</span></li>
+        <li><span>Simons Foundation Collab. on Black Holes and Strong Gravity: <em>Annual Meeting (Flatiron Institute)</em></span><span class="when">2026</span></li>
+        <li><span>Canadian Institute for Theoretical Astrophysics: <em>Bleeding edge of gravitational-wave source populations workshop</em></span><span class="when">2026</span></li>
+        <li><span>Niels Bohr Institute: <em>Ringdown Inside and Out / Black Holes Inside and Out</em></span><span class="when">2024</span></li>
+      </ul>
+    </div>
+    <div class="entry">
+      <h3>Summer school lectures</h3>
+      <ul class="dated">
+        <li><span>IGWN Summer School at Perimeter Institute (<a href="https://pirsa.org/26080018">recording</a>)</span><span class="when">2026</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <h2>Student research mentorship</h2>
+  <div>
+    <div class="entry">
+      <div class="head"><h3>Nicole Khusid, <span class="aside">PhD candidate, Stony Brook University</span></h3><span class="when">2025 – present</span></div>
+      <p>Key analysis for GW250114 under my mentorship presented at internal LIGO meetings, leading to Nicole joining writing team for <a href="https://journals.aps.org/prl/abstract/10.1103/kw5g-d732">flagship LVK GW250114 paper</a> (300+ citations). We are now preparing another manuscript for publication with Nicole as first author, on systematics study of fits to black-hole ringdown signals.</p>
+    </div>
+    <div class="entry">
+      <div class="head"><h3>Karen Kang, <span class="aside">PhD candidate, Princeton University</span></h3><span class="when">2026 – present</span></div>
+      <p>Numerical experiments in black-hole perturbation theory, co-advised by Sizheng Ma (Hubble Fellow, Johns Hopkins University). Publication led by Karen expected in early 2027.</p>
+    </div>
+    <div class="entry">
+      <div class="head"><h3>Dirk Kuiper, <span class="aside">PhD candidate, University of Amsterdam</span></h3><span class="when">2026 – present</span></div>
+      <p>Classification of false-positive detection candidates caused by radio-frequency interference in CHIME/FRB catalog.</p>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <h2>Honors and awards</h2>
+  <div>
+    <ul class="dated">
+      <li><span>LVK Meeting Poster Prize, Honourable Mention (2nd Place)</span><span class="when">2024</span></li>
+      <li><span>Phi Beta Kappa Honor Society</span><span class="when">2019</span></li>
+      <li><span>UCEAP Promise Award</span><span class="when">2017–18</span></li>
+      <li><span>UCSB Physics Abroad Scholarship (highly competitive, sole recipient)</span><span class="when">2017</span></li>
+      <li><span>LION Summer School: Modern Physics at all Scales, Leiden University</span><span class="when">2017</span></li>
+    </ul>
+  </div>
+</section>
+
+<section class="section">
+  <h2>Teaching</h2>
+  <div>
+    <div class="entry">
+      <div class="head"><h3>Graduate Teaching Assistant, Columbia University</h3><span class="when">Sep. 2019 – Apr. 2021</span></div>
+      <p>Taught Introduction to Experimental Physics Laboratory 1 and 2, and Introduction to Electromagnetism.</p>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <h2>Outreach</h2>
+  <div>
+    <div class="entry">
+      <div class="head"><h3>Reading Team: Math Program</h3><span class="when">Jan. 2021 – Jan. 2022</span></div>
+      <p>After-school program providing math education to underprivileged kindergarten and elementary students in Harlem. Led math-based activities with groups of students from 2nd – 5th grade.</p>
+    </div>
+    <div class="entry">
+      <div class="head"><h3>NSF LIGO Documentary</h3><span class="when">Aug. 2024</span></div>
+      <p>Interviewed for NSF-funded documentary on Advanced LIGO.</p>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <h2>Service</h2>
+  <div>
+    <div class="entry">
+      <h3>Referee reports</h3>
+      <table>
+        <thead><tr><th scope="col">Journal</th><th scope="col">Papers reviewed</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Physical Review Letters</th><td>1</td></tr>
+          <tr><th scope="row">Classical and Quantum Gravity</th><td>1</td></tr>
+          <tr><th scope="row">Physical Review D</th><td>3</td></tr>
+          <tr><th scope="row">The Astrophysical Journal</th><td>1</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="entry">
+      <h3>Internal LIGO Collaboration reviews</h3>
+      <p>TEOBPM Pipeline: Designated reviewer of all parameter estimation results from TEOBPM ringdown model.</p>
+      <p>QNM Rational Filter Pipeline: Designated reviewer.</p>
+    </div>
+    <div class="entry">
+      <h3>CHIME/FRB</h3>
+      <p>Annual tsar service of CHIME/FRB, validating detections and maintaining instrument operations (~200 hours yearly).</p>
+    </div>
+  </div>
+</section>
+
+</main>
+</div>
+</body>
+</html>
